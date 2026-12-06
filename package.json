@@ -1,0 +1,20 @@
+{
+  "name": "@voyagetracable/ink-cel-shaders",
+  "version": "1.0.0",
+  "description": "Stylized Comic Ink, Anime Cel, rotated CMYK halftone, Sobel edge-silhouette, and stepped-motion shader presets in GLSL and WGSL.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://playdimension.ai/forge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dcharlot65-voyage/ink-cel-shaders.git"
+  },
+  "license": "MIT OR Apache-2.0",
+  "author": "Voyage Tracable, LLC <contact@voyagetracable.com>"
+}
